@@ -32,7 +32,7 @@ function manifestHandler(manifest: AddonManifest): RouteHandler {
       {
         ...manifest,
         resources: ["search", "stream"],
-        allowDownloads: 1,
+        allowDownloads: 0,
         bitchordAuth: true,
       },
       { "cache-control": "public, max-age=300, s-maxage=300" },
